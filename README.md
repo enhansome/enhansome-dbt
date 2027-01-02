@@ -58,7 +58,7 @@ General material to learn dbt and analytics engineering. Topic-specific guides l
 
 Structured courses, free and paid.
 
-* [Data Engineering Zoomcamp](https://github.com/DataTalksClub/data-engineering-zoomcamp) ⭐ 47,202 | 🐛 9 | 🌐 Jupyter Notebook | 📅 2026-12-02 - Data engineering course on cutting edge tools including dbt.
+* [Data Engineering Zoomcamp](https://github.com/DataTalksClub/data-engineering-zoomcamp) ⭐ 47,713 | 🐛 16 | 🌐 Jupyter Notebook | 📅 2026-12-27 - Data engineering course on cutting edge tools including dbt.
 * [The Work Gym dbt course](https://theworkgym.com/dbt/) - Practice in a browser IDE modeled on dbt: models, sources, tests, Jinja, incremental models and snapshots, with 342 checked exercises and five projects. First unit free, the rest paid.
 * [Advanced dbt](https://uplimit.com/course/advanced-dbt) - Paid Uplimit course on advanced dbt topics.
 * [Mastering dbt: Beginner to Pro](https://www.udemy.com/course/mastering-dbt-data-build-tool-bootcamp/) - Paid Udemy course that covers theory, building a dbt project from scratch, and deploying to dbt Cloud.
@@ -72,7 +72,7 @@ Structured courses, free and paid.
 
 Hands-on walkthroughs and quick references.
 
-* [dbt-tips](https://github.com/erika-e/dbt-tips) ⭐ 403 | 🐛 2 | 📅 2022-10-12 - Excellent companion to your dbt practice with rich collection of tips.
+* [dbt-tips](https://github.com/erika-e/dbt-tips) ⭐ 399 | 🐛 1 | 📅 2022-10-12 - Excellent companion to your dbt practice with rich collection of tips.
 * [Jinja cheatsheet](https://github.com/zsombor-flds/dbt-jinja-cheatsheet) ⭐ 41 | 🐛 1 | 📅 2022-07-25 - Quick reference for the Jinja syntax used in dbt models and macros.
 * [dbt Jinja Functions Cheat Sheet](https://datacoves.com/post/dbt-jinja-functions-cheat-sheet) - Datacoves' cheat sheet covering the Jinja additions in dbt Core.
 * [The Ultimate Guide to dbt](https://count.co/canvas/JpkaYdqr9oN) - A comprehensive canvas guide to dbt, from the basics to advanced topics.
@@ -121,12 +121,12 @@ Tools for writing, checking and generating dbt code.
 
 Editor extensions and local web UIs for working on dbt projects.
 
-* [dbt Power User](https://github.com/AltimateAI/vscode-dbt-power-user) ⭐ 585 | 🐛 107 | 🌐 JavaScript | 📅 2026-12-01 - VS Code extension for dbt: model lineage, query preview, autocompletion and documentation.
+* [dbt Power User](https://github.com/AltimateAI/vscode-dbt-power-user) ⭐ 586 | 🐛 118 | 🌐 JavaScript | 📅 2026-12-31 - VS Code extension for dbt: model lineage, query preview, autocompletion and documentation.
 * [dbtpal](https://github.com/PedramNavid/dbtpal) ⭐ 138 | 🐛 10 | 🌐 Lua | 📅 2025-06-19 - A Neovim plugin for dbt model editing.
-* [dbt-ui](https://github.com/data-diving/dbt-ui) ⭐ 130 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-06 - A modern web-based user interface for dbt-core projects.
-* [dbt-Workbench](https://github.com/rezer-bleede/dbt-Workbench) ⭐ 74 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-28 - An open UI for dbt providing model browsing, lineage visualization, run orchestration, documentation, environment management — without vendor lock-in. Designed for local, on‑prem, and air‑gapped deployments.
+* [dbt-ui](https://github.com/data-diving/dbt-ui) ⭐ 131 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-06 - A modern web-based user interface for dbt-core projects.
+* [dbt-Workbench](https://github.com/rezer-bleede/dbt-Workbench) ⭐ 75 | 🐛 9 | 🌐 Python | 📅 2026-12-28 - An open UI for dbt providing model browsing, lineage visualization, run orchestration, documentation, environment management — without vendor lock-in. Designed for local, on‑prem, and air‑gapped deployments.
 * [dbt-command-center](https://github.com/montara-io/dbt-command-center) ⭐ 31 | 🐛 9 | 🌐 TypeScript | 📅 2025-04-20 - A local web application that provides a user-friendly interface to monitor and manage dbt runs.
-* [cte-diff](https://github.com/MarkPhamm/cte-diff) ⭐ 8 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-01 - VS Code extension to preview and compare dbt CTEs on both sides of a diff.
+* [cte-diff](https://github.com/MarkPhamm/cte-diff) ⭐ 9 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-31 - VS Code extension to preview and compare dbt CTEs on both sides of a diff.
 * [Lunapad](https://lunapad.dev/) - Open-source notebook for running, exploring, and debugging dbt projects with interactive data analysis.
 * [Turntable VS Code extension](https://www.turntable.so/extension) - Docs composer and column-level lineage in VS Code.
 
@@ -134,14 +134,14 @@ Editor extensions and local web UIs for working on dbt projects.
 
 Linters, formatters and checks that keep a project consistent.
 
-* [SQLFluff](https://github.com/sqlfluff/sqlfluff) ⭐ 10,040 | 🐛 291 | 🌐 Python | 📅 2026-12-02 - SQL linter that supports dbt and Jinja templating.
-* [dbt-checkpoint](https://github.com/dbt-checkpoint/dbt-checkpoint) ⭐ 773 | 🐛 46 | 🌐 Python | 📅 2026-11-12 - Pre-commit hooks that check your dbt project (docs, tests, naming) before changes are committed.
-* [dbt-project-evaluator](https://github.com/dbt-labs/dbt-project-evaluator) ⭐ 585 | 🐛 23 | 🌐 Python | 📅 2026-11-18 - Highlights areas of a dbt project that are misaligned with dbt Labs' best practices.
-* [sqlfmt](https://github.com/tconbeer/sqlfmt) ⭐ 550 | 🐛 44 | 🌐 Python | 📅 2026-11-30 - Formats your dbt SQL code so you don't have to.
-* [dbt-score](https://github.com/PicnicSupermarket/dbt-score) ⭐ 250 | 🐛 17 | 🌐 Python | 📅 2026-12-01 - Linter for dbt metadata.
-* [dbt-coverage](https://github.com/slidoapp/dbt-coverage) ⭐ 242 | 🐛 19 | 🌐 Python | 📅 2026-10-07 - Checks dbt docs and tests coverage.
-* [dbt-bouncer](https://github.com/godatadriven/dbt-bouncer) ⭐ 140 | 🐛 3 | 🌐 Python | 📅 2026-12-02 - Configure and enforce conventions for your dbt project.
-* [dbt-meta-testing](https://github.com/tnightengale/dbt-meta-testing) ⭐ 133 | 🐛 10 | 🌐 SQL | 📅 2026-04-16 - Enforce documentation and test coverage on your models.
+* [SQLFluff](https://github.com/sqlfluff/sqlfluff) ⭐ 10,088 | 🐛 287 | 🌐 Python | 📅 2027-01-02 - SQL linter that supports dbt and Jinja templating.
+* [dbt-checkpoint](https://github.com/dbt-checkpoint/dbt-checkpoint) ⭐ 776 | 🐛 48 | 🌐 Python | 📅 2026-11-12 - Pre-commit hooks that check your dbt project (docs, tests, naming) before changes are committed.
+* [dbt-project-evaluator](https://github.com/dbt-labs/dbt-project-evaluator) ⭐ 587 | 🐛 24 | 🌐 Python | 📅 2026-12-03 - Highlights areas of a dbt project that are misaligned with dbt Labs' best practices.
+* [sqlfmt](https://github.com/tconbeer/sqlfmt) ⭐ 549 | 🐛 50 | 🌐 Python | 📅 2026-12-28 - Formats your dbt SQL code so you don't have to.
+* [dbt-score](https://github.com/PicnicSupermarket/dbt-score) ⭐ 250 | 🐛 19 | 🌐 Python | 📅 2027-01-01 - Linter for dbt metadata.
+* [dbt-coverage](https://github.com/slidoapp/dbt-coverage) ⭐ 241 | 🐛 21 | 🌐 Python | 📅 2026-12-24 - Checks dbt docs and tests coverage.
+* [dbt-bouncer](https://github.com/godatadriven/dbt-bouncer) ⭐ 142 | 🐛 7 | 🌐 Python | 📅 2027-01-01 - Configure and enforce conventions for your dbt project.
+* [dbt-meta-testing](https://github.com/tnightengale/dbt-meta-testing) ⭐ 134 | 🐛 10 | 🌐 SQL | 📅 2026-04-16 - Enforce documentation and test coverage on your models.
 * [dbt-doctor](https://github.com/northgraindata/dbt-doctor) ⭐ 70 | 🐛 0 | 🌐 TypeScript | 📅 2026-07-14 - CLI health check and linter for dbt projects (SQL, YAML, Jinja): 190+ custom rules, optional SQLFluff, 0–100 score, GitHub Actions CI, and coding-agent skills.
 * [dbtective](https://github.com/feliblo/dbtective) ⭐ 44 | 🐛 0 | 🌐 Rust | 📅 2026-09-24 - Rust-powered linter that checks dbt projects and their metadata against best practices.
 * [oliver-twist](https://github.com/autotraderuk/oliver-twist) ⭐ 40 | 🐛 16 | 🌐 Python | 📅 2021-11-02 - Audits the dbt DAG and generates a summary report.
@@ -150,9 +150,9 @@ Linters, formatters and checks that keep a project consistent.
 
 Scaffold projects and generate models, sources and YAML.
 
-* [dbt-codegen](https://github.com/dbt-labs/dbt-codegen) ⭐ 678 | 🐛 25 | 🌐 Makefile | 📅 2026-10-01 - Macros that generate dbt code, and log it to the command line.
-* [dbt-osmosis](https://github.com/z3z1ma/dbt-osmosis) ⭐ 641 | 🐛 1 | 🌐 Python | 📅 2026-12-02 - Automated YAML management and a Streamlit workbench to speed up dbt development.
-* [dbt-invoke](https://github.com/Dashlane/dbt-invoke) ⭐ 72 | 🐛 12 | 🌐 Python | 📅 2024-07-31 - CLI for creating, updating, and deleting dbt property files.
+* [dbt-codegen](https://github.com/dbt-labs/dbt-codegen) ⭐ 674 | 🐛 29 | 🌐 Makefile | 📅 2026-12-11 - Macros that generate dbt code, and log it to the command line.
+* [dbt-osmosis](https://github.com/z3z1ma/dbt-osmosis) ⭐ 640 | 🐛 6 | 🌐 Python | 📅 2027-01-01 - Automated YAML management and a Streamlit workbench to speed up dbt development.
+* [dbt-invoke](https://github.com/Dashlane/dbt-invoke) ⭐ 71 | 🐛 12 | 🌐 Python | 📅 2024-07-31 - CLI for creating, updating, and deleting dbt property files.
 * [cookiecutter-dbt](https://github.com/datacoves/cookiecutter-dbt) ⭐ 50 | 🐛 3 | 🌐 Python | 📅 2023-08-08 - Cookiecutter template for dbt projects.
 * [dbt-cue](https://github.com/gilcrest/dbt-cue) ⭐ 11 | 🐛 0 | 🌐 CUE | 📅 2024-02-14 - Generate dbt yml files using the CUE language.
 * [dbt-coves](https://pypi.org/project/dbt-coves/) - CLI tool for generating a scaffold for your dbt project.
@@ -161,14 +161,14 @@ Scaffold projects and generate models, sources and YAML.
 
 Smaller helpers for day-to-day dbt work.
 
-* [dbt-artifacts-parser](https://github.com/yu-iskw/dbt-artifacts-parser) ⭐ 119 | 🐛 14 | 🌐 Python | 📅 2026-10-25 - Work with `catalog.json`, `manifest.json`, `run_results.json` and `sources.json` as Python objects.
+* [dbt-artifacts-parser](https://github.com/yu-iskw/dbt-artifacts-parser) ⭐ 121 | 🐛 9 | 🌐 Python | 📅 2026-12-23 - Work with `catalog.json`, `manifest.json`, `run_results.json` and `sources.json` as Python objects.
 * [dbt-ibis](https://github.com/binste/dbt-ibis) ⭐ 75 | 🐛 7 | 🌐 Python | 📅 2025-03-18 - Write your dbt models using [Ibis](https://ibis-project.org/), the portable Python dataframe library.
 * [fzf-dbt](https://github.com/Infused-Insight/fzf-dbt) ⭐ 73 | 🐛 2 | 🌐 Shell | 📅 2023-07-26 - Search dbt models interactively from terminal.
 * [dbt-container-skeleton](https://github.com/gnilrets/dbt-container-skeleton) ⭐ 58 | 🐛 1 | 🌐 Python | 📅 2022-06-02 - All the basics to get a nice containerized dbt development environment.
 * [dbt-feature-flags](https://github.com/z3z1ma/dbt-feature-flags) ⭐ 35 | 🐛 0 | 🌐 Python | 📅 2026-07-05 - Feature Flags in dbt models.
 * [fst: flow state tool](https://github.com/sungchun12/fst) ⭐ 34 | 🐛 15 | 🌐 Python | 📅 2023-06-13 - A tool to help you stay in flow state while developing dbt models.
 * [dbtenv](https://github.com/brooklyn-data/dbtenv) ⭐ 31 | 🐛 4 | 🌐 Python | 📅 2022-10-27 - A version manager for dbt.
-* [backfill](https://github.com/shyamsivakumar/backfill) ⭐ 1 | 🐛 0 | 🌐 Go | 📅 2026-07-14 - Terminal footer that pays you while dbt runs - one sponsored line on the bottom row during long commands (dbt Core and dbt Cloud CLI), 50% ad revenue share. Open-source Go CLI; never reads your code, queries, or output.
+* [backfill](https://github.com/shyamsivakumar/backfill) - Terminal footer that pays you while dbt runs - one sponsored line on the bottom row during long commands (dbt Core and dbt Cloud CLI), 50% ad revenue share. Open-source Go CLI; never reads your code, queries, or output.
 * [Run changed models based on Git status](https://discourse.getdbt.com/t/tips-and-tricks-about-working-with-dbt/287/2) - Handy bash function to run changed models since last commit.
 * [How we set up our computers for working on dbt projects](https://discourse.getdbt.com/t/how-we-set-up-our-computers-for-working-on-dbt-projects/243) - Tools and setup tips that improve the dbt development experience.
 
@@ -180,15 +180,15 @@ Generative AI for dbt: giving agents access to your project, and LLM-powered too
 
 MCP servers, agent skills and harnesses that let coding agents and assistants work with dbt.
 
-* [Altimate Code](https://github.com/AltimateAI/altimate-code) ⭐ 825 | 🐛 385 | 🌐 TypeScript | 📅 2026-12-02 - Open-source data engineering harness with 100+ deterministic tools for building, validating, optimizing, and shipping data products — usable from any LLM, across your warehouses. Ranked #1 on ADE-Bench (78%).
-* [dbt-agent-skills](https://github.com/dbt-labs/dbt-agent-skills) ⭐ 777 | 🐛 43 | 🌐 Python | 📅 2026-11-06 - A curated collection of agent skills, built and maintained by dbt Labs, to help AI coding agents work more effectively with dbt.
-* [dbt MCP Server](https://github.com/dbt-labs/dbt-mcp) ⭐ 626 | 🐛 50 | 🌐 Python | 📅 2026-11-30 - Official dbt Labs MCP server: lets AI agents query the dbt Semantic Layer, discover models and lineage, and run dbt commands.
-* [Loom](https://github.com/ClickHouse/loom) ⭐ 263 | 🐛 180 | 🌐 Python | 📅 2026-12-02 - MCP code index for dbt models, macros and references between them.
-* [Dex](https://github.com/exmergo/dex) ⭐ 162 | 🐛 291 | 🌐 Python | 📅 2026-12-02 - Agent skills (Claude Code, Codex) that author dbt models, tests, and MetricFlow semantic models as reviewable diffs, profile source warehouses read-only, and detect schema, grain, and semantic drift. Apache-2.0.
-* [schemagate](https://github.com/ashishsinha1602/schemagate) ⭐ 128 | 🐛 6 | 🌐 Python | 📅 2026-12-02 - Imports dbt semantic models (`semantic_manifest.json`) so an MCP server or LangChain retriever gives the LLM only the tables a question needs: about 91% fewer schema tokens on text-to-SQL, 74.34 EX on BIRD's hidden test set.
+* [Altimate Code](https://github.com/AltimateAI/altimate-code) ⭐ 830 | 🐛 377 | 🌐 TypeScript | 📅 2026-12-31 - Open-source data engineering harness with 100+ deterministic tools for building, validating, optimizing, and shipping data products — usable from any LLM, across your warehouses. Ranked #1 on ADE-Bench (78%).
+* [dbt-agent-skills](https://github.com/dbt-labs/dbt-agent-skills) ⭐ 803 | 🐛 44 | 🌐 Python | 📅 2026-12-07 - A curated collection of agent skills, built and maintained by dbt Labs, to help AI coding agents work more effectively with dbt.
+* [dbt MCP Server](https://github.com/dbt-labs/dbt-mcp) ⭐ 632 | 🐛 56 | 🌐 Python | 📅 2026-12-30 - Official dbt Labs MCP server: lets AI agents query the dbt Semantic Layer, discover models and lineage, and run dbt commands.
+* [Loom](https://github.com/ClickHouse/loom) ⭐ 416 | 🐛 482 | 🌐 Python | 📅 2027-01-02 - MCP code index for dbt models, macros and references between them.
+* [Dex](https://github.com/exmergo/dex) ⭐ 174 | 🐛 336 | 🌐 Python | 📅 2027-01-02 - Agent skills (Claude Code, Codex) that author dbt models, tests, and MetricFlow semantic models as reviewable diffs, profile source warehouses read-only, and detect schema, grain, and semantic drift. Apache-2.0.
+* [schemagate](https://github.com/ashishsinha1602/schemagate) ⭐ 130 | 🐛 7 | 🌐 Python | 📅 2026-12-29 - Imports dbt semantic models (`semantic_manifest.json`) so an MCP server or LangChain retriever gives the LLM only the tables a question needs: about 91% fewer schema tokens on text-to-SQL, 74.34 EX on BIRD's hidden test set.
 * [dbt-cli-mcp](https://github.com/MammothGrowth/dbt-cli-mcp) ⭐ 18 | 🐛 4 | 🌐 Python | 📅 2025-06-26 - MCP server that wraps the dbt CLI, so agents can run, test and inspect dbt projects.
-* [dlin](https://github.com/eitsupi/dlin) ⭐ 17 | 🐛 2 | 🌐 Rust | 📅 2026-11-26 - Gives coding agents instant dbt lineage: no dbt compile, no Python, no grep. Fast model-level lineage CLI parsing SQL files directly (or a `manifest.json`), with experimental column-level lineage too.
-* [dbprint](https://github.com/jakubro/dbprint) ⭐ 4 | 🐛 2 | 🌐 Python | 📅 2026-12-01 - Snapshots each warehouse table's DDL, joins and column values (value lists, null shares, ranges) into files committed to your repo, which coding agents read through an MCP server or a skill instead of querying the warehouse. Reads column lineage from a compiled dbt manifest, so a note on a source column reaches the model columns built from it.
+* [dlin](https://github.com/eitsupi/dlin) ⭐ 17 | 🐛 4 | 🌐 Rust | 📅 2026-12-31 - Gives coding agents instant dbt lineage: no dbt compile, no Python, no grep. Fast model-level lineage CLI parsing SQL files directly (or a `manifest.json`), with experimental column-level lineage too.
+* [dbprint](https://github.com/jakubro/dbprint) ⭐ 5 | 🐛 3 | 🌐 Python | 📅 2026-12-15 - Snapshots each warehouse table's DDL, joins and column values (value lists, null shares, ranges) into files committed to your repo, which coding agents read through an MCP server or a skill instead of querying the warehouse. Reads column lineage from a compiled dbt manifest, so a note on a source column reaches the model columns built from it.
 * [Bonnard](https://bonnard.ai) - Governed, multi-tenant MCP access to customer data. Turn your dbt models into a secure, per-customer MCP for AI agents.
 
 ### AI Assistants & Tools
@@ -197,7 +197,7 @@ LLM-powered analysts, assistants and generators built on dbt projects.
 
 * [Ragstar](https://github.com/pragunbhutani/dbt-llm-agent) ⭐ 180 | 🐛 4 | 🌐 Python | 📅 2026-09-06 - AI data analyst that builds a knowledge base from your dbt models and docs and answers questions in a web app or Slack (formerly dbt-llm-tools).
 * [Entity matching with LLMs in dbt](https://github.com/jacopotagliabue/foundation-models-for-dbt-entity-matching) ⭐ 112 | 🐛 0 | 🌐 Python | 📅 2023-04-01 - An experiment in productionizing LLMs: a dbt pipeline that asks a language model whether two product records are the same item.
-* [datapilot](https://github.com/AltimateAI/datapilot-cli) ⭐ 43 | 🐛 5 | 🌐 Python | 📅 2026-10-06 - CLI for Altimate's AI teammate that checks SQL and dbt projects against best practices.
+* [datapilot](https://github.com/AltimateAI/datapilot-cli) ⭐ 44 | 🐛 3 | 🌐 Python | 📅 2026-10-06 - CLI for Altimate's AI teammate that checks SQL and dbt projects against best practices.
 * [turboYAML](https://github.com/fredbrowne/turboYAML) ⭐ 12 | 🐛 1 | 🌐 Python | 📅 2024-03-25 - An AI-powered CLI tool for converting dbt SQL files to YAML using OpenAI.
 * [Dot](https://www.getdot.ai/integrations/dbt) - AI data analyst for Slack, Microsoft Teams and the web. Syncs your dbt project (model and column docs, SQL, lineage) to write more accurate SQL, and exports its dashboards back to dbt as exposures.
 
@@ -209,12 +209,12 @@ Test your models and keep an eye on the data they produce.
 
 Testing frameworks, packages and guides, from unit tests to data contracts.
 
-* [dbt-unit-testing](https://github.com/EqualExperts/dbt-unit-testing) ⭐ 448 | 🐛 26 | 🌐 Shell | 📅 2026-05-13 - Package which contains macros to support unit testing.
-* [dbt-expectations](https://github.com/metaplane/dbt-expectations) ⭐ 170 | 🐛 25 | 🌐 Shell | 📅 2026-05-17 - Great Expectations-style tests as dbt macros. Maintained fork by Metaplane of the original calogica package, which is no longer supported.
-* [Misata](https://github.com/rasinmuhammed/misata) ⭐ 80 | 🐛 5 | 🌐 Python | 📅 2026-12-01 - Generate known-answer seed and test data for dbt models: declare the expected aggregates (revenue curves, rates, rollups) and assert your models return them exactly.
+* [dbt-unit-testing](https://github.com/EqualExperts/dbt-unit-testing) ⭐ 446 | 🐛 26 | 🌐 Shell | 📅 2026-05-13 - Package which contains macros to support unit testing.
+* [dbt-expectations](https://github.com/metaplane/dbt-expectations) ⭐ 172 | 🐛 25 | 🌐 Shell | 📅 2026-05-17 - Great Expectations-style tests as dbt macros. Maintained fork by Metaplane of the original calogica package, which is no longer supported.
+* [Misata](https://github.com/rasinmuhammed/misata) ⭐ 82 | 🐛 5 | 🌐 Python | 📅 2026-12-04 - Generate known-answer seed and test data for dbt models: declare the expected aggregates (revenue curves, rates, rollups) and assert your models return them exactly.
 * [dbt-assertions](https://github.com/AxelThevenot/dbt-assertions) ⭐ 73 | 🐛 2 | 📅 2025-11-25 - Package to assert rows in-line with dbt macros.
 * [pytest-dbt-core](https://github.com/godatadriven/pytest-dbt-core) ⭐ 61 | 🐛 8 | 🌐 Python | 📅 2026-07-06 - A pytest plugin for testing your dbt projects.
-* [dbt-testgen](https://github.com/kgmcquate/dbt-testgen) ⭐ 37 | 🐛 6 | 🌐 Shell | 📅 2024-02-28 - Generate dbt tests based on sample data.
+* [dbt-testgen](https://github.com/kgmcquate/dbt-testgen) ⭐ 36 | 🐛 6 | 🌐 Shell | 📅 2024-02-28 - Generate dbt tests based on sample data.
 * [data-contract-validator](https://github.com/OGsiji/data-contract-validator) ⭐ 6 | 🐛 0 | 🌐 Python | 📅 2026-08-15 - Fails the pull request when a model stops producing what a downstream consumer expects. Reads columns from `catalog.json`/`manifest.json` (falling back to a sqlglot parse of the SQL) and compares them against reverse-ETL destinations such as HubSpot CRM and against FastAPI/Pydantic services, in CI or pre-commit.
 * [grainguard](https://github.com/rohitchaurasia195-web/GRAINGUARD) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-10-03 - Static checker that flags SUM, COUNT and AVG computed after joins that can repeat rows (fan outs and chasm traps). Infers the grain of every model from unique tests and the SQL itself, with no warehouse connection, so it runs in CI or pre-commit.
 * [Data Contract CLI](https://cli.datacontract.com/dbt) - Generates dbt tests and model metadata from data contracts in the Open Data Contract Standard (ODCS) and runs them, so a contract stays the source of truth for your models.
@@ -229,13 +229,13 @@ Testing frameworks, packages and guides, from unit tests to data contracts.
 
 Monitoring, anomaly detection and alerting on the data your models build.
 
-* [Elementary](https://github.com/elementary-data/elementary) ⭐ 2,442 | 🐛 25 | 🌐 HTML | 📅 2026-12-02 - Data observability for dbt: anomaly detection as dbt tests, plus a report of test results and run history.
+* [Elementary](https://github.com/elementary-data/elementary) ⭐ 2,459 | 🐛 21 | 🌐 HTML | 📅 2026-12-31 - Data observability for dbt: anomaly detection as dbt tests, plus a report of test results and run history.
 * [re\_data](https://github.com/re-data/re-data) ⭐ 1,576 | 🐛 72 | 🌐 HTML | 📅 2024-04-30 - A dbt package for monitoring metrics and detecting anomalies.
-* [DataKitchen Open Source Data Observability](https://github.com/DataKitchen/data-observability-installer) ⭐ 144 | 🐛 7 | 🌐 Python | 📅 2026-11-20 - Open source observability and alerting across your data estate, with fast data quality test generation and execution.
-* [DataOps TestGen](https://github.com/DataKitchen/dataops-testgen) ⭐ 81 | 🐛 3 | 🌐 Python | 📅 2026-11-23 - Open-source data quality tool that complements `dbt test`: profiles the tables your models build and the sources they read, generates tests from the profiling results, and monitors freshness, volume, and schema, with a web UI.
-* [dq-tools](https://github.com/infinitelambda/dq-tools) ⭐ 59 | 🐛 1 | 🌐 PLpgSQL | 📅 2026-08-21 - Store dbt test results and visualize them in a BI dashboard built on 6 data quality KPIs.
-* [Scherlok](https://github.com/rbmuller/scherlok) ⭐ 14 | 🐛 11 | 🌐 Python | 📅 2026-11-18 - Zero-config data quality CLI that complements `dbt test` with auto-detected anomalies (volume, schema drift, freshness, distribution, cardinality) on every materialized model after `dbt run`.
-* [Aegis DQ](https://github.com/aegis-dq/aegis-dq) ⭐ 6 | 🐛 9 | 🌐 Python | 📅 2026-05-27 - Agentic data quality framework that runs YAML rules against your warehouse (DuckDB, BigQuery, Snowflake, Databricks, Athena, PostgreSQL), then uses LLMs to diagnose failures, trace root causes, and propose SQL fixes. Pairs naturally with dbt models as the validation layer after `dbt run`.
+* [DataKitchen Open Source Data Observability](https://github.com/DataKitchen/data-observability-installer) ⭐ 147 | 🐛 8 | 🌐 Python | 📅 2026-12-30 - Open source observability and alerting across your data estate, with fast data quality test generation and execution.
+* [DataOps TestGen](https://github.com/DataKitchen/dataops-testgen) ⭐ 83 | 🐛 3 | 🌐 Python | 📅 2026-12-21 - Open-source data quality tool that complements `dbt test`: profiles the tables your models build and the sources they read, generates tests from the profiling results, and monitors freshness, volume, and schema, with a web UI.
+* [dq-tools](https://github.com/infinitelambda/dq-tools) ⭐ 59 | 🐛 0 | 🌐 PLpgSQL | 📅 2026-12-07 - Store dbt test results and visualize them in a BI dashboard built on 6 data quality KPIs.
+* [Scherlok](https://github.com/rbmuller/scherlok) ⭐ 15 | 🐛 8 | 🌐 Python | 📅 2026-12-22 - Zero-config data quality CLI that complements `dbt test` with auto-detected anomalies (volume, schema drift, freshness, distribution, cardinality) on every materialized model after `dbt run`.
+* [Aegis DQ](https://github.com/aegis-dq/aegis-dq) ⭐ 8 | 🐛 9 | 🌐 Python | 📅 2026-05-27 - Agentic data quality framework that runs YAML rules against your warehouse (DuckDB, BigQuery, Snowflake, Databricks, Athena, PostgreSQL), then uses LLMs to diagnose failures, trace root causes, and propose SQL fixes. Pairs naturally with dbt models as the validation layer after `dbt run`.
 * [Upstrace](https://github.com/ashg2099/upstrace) ⭐ 0 | 🐛 3 | 🌐 Python | 📅 2026-09-17 - Column-level drift detection and lineage-based root-cause analysis for dbt projects.
 * [diqu](https://diqu.iflambda.com/latest/) - CLI companion that turns dbt test results into detailed alerts on the platforms your team already uses.
 * [BigQuery Stale data detection](https://eponkratova.medium.com/stale-data-detection-with-dbt-and-bigquery-dataset-metadata-662196cf9370) - Stale data detection with dbt and BigQuery dataset metadata.
@@ -246,15 +246,15 @@ Monitoring, anomaly detection and alerting on the data your models build.
 
 Ship changes safely: slim CI, data diffs, deployment patterns and pull request workflows.
 
-* [reladiff](https://github.com/erezsh/reladiff) ⭐ 548 | 🐛 23 | 🌐 Python | 📅 2025-08-18 - Diff large datasets within or across databases. Maintained continuation of Datafold's data-diff, which is archived.
-* [dbt-ci-cd](https://github.com/bruno-szdl/dbt-ci-cd) ⭐ 190 | 🐛 3 | 📅 2025-08-24 - Example setup that demonstrates best practices for testing and deploying dbt models.
-* [dbt-beyond-the-basics](https://github.com/pgoslatara/dbt-beyond-the-basics) ⭐ 110 | 🐛 2 | 🌐 Python | 📅 2026-08-17 - Showcase of advanced options when running CI for dbt.
-* [dbt-dry-run](https://github.com/autotraderuk/dbt-dry-run) ⭐ 105 | 🐛 13 | 🌐 Python | 📅 2026-07-22 - Auto Trader's tool that validates a whole dbt project with BigQuery dry run jobs, catching invalid SQL in seconds without running any models.
+* [reladiff](https://github.com/erezsh/reladiff) ⭐ 550 | 🐛 24 | 🌐 Python | 📅 2025-08-18 - Diff large datasets within or across databases. Maintained continuation of Datafold's data-diff, which is archived.
+* [dbt-ci-cd](https://github.com/bruno-szdl/dbt-ci-cd) ⭐ 189 | 🐛 3 | 📅 2025-08-24 - Example setup that demonstrates best practices for testing and deploying dbt models.
+* [dbt-beyond-the-basics](https://github.com/pgoslatara/dbt-beyond-the-basics) ⭐ 110 | 🐛 2 | 🌐 Python | 📅 2026-12-28 - Showcase of advanced options when running CI for dbt.
+* [dbt-dry-run](https://github.com/autotraderuk/dbt-dry-run) ⭐ 105 | 🐛 13 | 🌐 Python | 📅 2026-12-07 - Auto Trader's tool that validates a whole dbt project with BigQuery dry run jobs, catching invalid SQL in seconds without running any models.
+* [dbt-lineage](https://github.com/sipemu/dbt-lineage-viewer) ⭐ 27 | 🐛 3 | 🌐 Rust | 📅 2026-12-28 - Comments on every pull request with the downstream models, columns and dashboards a change breaks, plus a `dbt run -s` selector for the minimal rebuild. Parses the project directly, so CI needs no warehouse, `dbt compile` or Python; also ships as a CLI, TUI, VS Code extension and MCP server.
+* [speedrunner](https://github.com/anthonyGosme/speedrunner) ⭐ 26 | 🐛 0 | 🌐 Python | 📅 2026-12-24 - Makes every dbt command start faster by keeping dbt preloaded in a background daemon and forking it per call, with no configuration. Measured: `dbt ls` 3.9 s to 1.2 s, `dbt --help` 2.7 s to 30 ms, same output as plain dbt.
 * [dbt-data-diff](https://github.com/infinitelambda/dbt-data-diff) ⭐ 26 | 🐛 1 | 🌐 PLpgSQL | 📅 2026-07-02 - Data-diff solution for dbt-ers with Snowflake.
-* [speedrunner](https://github.com/anthonyGosme/speedrunner) ⭐ 25 | 🐛 0 | 🌐 Python | 📅 2026-11-30 - Makes every dbt command start faster by keeping dbt preloaded in a background daemon and forking it per call, with no configuration. Measured: `dbt ls` 3.9 s to 1.2 s, `dbt --help` 2.7 s to 30 ms, same output as plain dbt.
-* [dbt-lineage](https://github.com/sipemu/dbt-lineage-viewer) ⭐ 24 | 🐛 3 | 🌐 Rust | 📅 2026-11-30 - Comments on every pull request with the downstream models, columns and dashboards a change breaks, plus a `dbt run -s` selector for the minimal rebuild. Parses the project directly, so CI needs no warehouse, `dbt compile` or Python; also ships as a CLI, TUI, VS Code extension and MCP server.
 * [DDO](https://github.com/marco-roy/DDO) ⭐ 16 | 🐛 1 | 📅 2021-05-11 - Perform DataOps & administrative CI/CD on your data warehouse.
-* [dbt-plan](https://github.com/PresentJay/dbt-plan) ⭐ 2 | 🐛 40 | 🌐 Python | 📅 2026-12-01 - `terraform plan` for dbt: diffs compiled SQL between two revisions to predict the DDL `dbt run` would emit. Names the columns an `on_schema_change: sync_all_columns` model will drop, the downstream models and data tests that drop breaks, and enforced-contract violations. Reads files only -- no warehouse connection -- so it runs locally before `dbt run` and on fork pull requests, where warehouse-connected checks cannot.
+* [dbt-plan](https://github.com/PresentJay/dbt-plan) ⭐ 2 | 🐛 41 | 🌐 Python | 📅 2027-01-01 - `terraform plan` for dbt: diffs compiled SQL between two revisions to predict the DDL `dbt run` would emit. Names the columns an `on_schema_change: sync_all_columns` model will drop, the downstream models and data tests that drop breaks, and enforced-contract violations. Reads files only -- no warehouse connection -- so it runs locally before `dbt run` and on fork pull requests, where warehouse-connected checks cannot.
 * [Guide to Running DBT in Production](https://jaehyeon.me/blog/2024-09-13-dbt-guide/) - A complete CI/CD process for a dbt project: defer (slim CI) and unit tests for CI, automatic deployment to lower environments, and [Write-Audit-Publish](https://lakefs.io/blog/data-engineering-patterns-write-audit-publish/) with dbt clone for production.
 * [DBT CI/CD Demo with BigQuery and GitHub Actions](https://jaehyeon.me/blog/2024-09-05-dbt-cicd-demo/) - A demo CI/CD implementation using GitHub Actions, including [slim CI](https://docs.getdbt.com/reference/node-selection/defer) and [unit tests](https://docs.getdbt.com/docs/build/unit-tests).
 * [How to Create CI/CD Pipelines for dbt Core](https://paulfry999.medium.com/v0-4-pre-chatgpt-how-to-create-ci-cd-pipelines-for-dbt-core-88e68ab506dd) - Implement dbt Cloud's Slim CI job pattern with dbt Core.
@@ -271,10 +271,10 @@ Ship changes safely: slim CI, data diffs, deployment patterns and pull request w
 
 Schedule and run dbt, and load the data it transforms.
 
-* [ingestr](https://github.com/bruin-data/ingestr) ⭐ 4,057 | 🐛 30 | 🌐 Go | 📅 2026-12-02 - CLI tool to copy data from any source to any destination with a single command. Load data into your warehouse before dbt transforms it. Supports 50+ sources including PostgreSQL, MongoDB, Salesforce, Shopify.
-* [Bruin](https://github.com/bruin-data/bruin) ⭐ 1,821 | 🐛 75 | 🌐 Go | 📅 2026-12-02 - Run and schedule dbt-style SQL transformations without Airflow. Adds data ingestion (50+ sources) and built-in data quality to the transformation layer. Open-source CLI or managed [Bruin Cloud](https://getbruin.com) for teams who want dbt Cloud-like experience with ingestion included.
+* [ingestr](https://github.com/bruin-data/ingestr) ⭐ 4,081 | 🐛 65 | 🌐 Go | 📅 2027-01-01 - CLI tool to copy data from any source to any destination with a single command. Load data into your warehouse before dbt transforms it. Supports 50+ sources including PostgreSQL, MongoDB, Salesforce, Shopify.
+* [Bruin](https://github.com/bruin-data/bruin) ⭐ 1,841 | 🐛 82 | 🌐 Go | 📅 2027-01-01 - Run and schedule dbt-style SQL transformations without Airflow. Adds data ingestion (50+ sources) and built-in data quality to the transformation layer. Open-source CLI or managed [Bruin Cloud](https://getbruin.com) for teams who want dbt Cloud-like experience with ingestion included.
 * [modal-dbt](https://github.com/trouze/modal-dbt) ⭐ 11 | 🐛 0 | 🌐 Python | 📅 2023-09-07 - Run dbt jobs on Modal, a serverless application platform.
-* [Datanika](https://github.com/datanika-io/datanika-core) ⭐ 0 | 🐛 14 | 🌐 Python | 📅 2026-12-02 - Open-source platform that runs dbt-core transformations alongside dlt-powered extract and load, with 36 connectors, cron scheduling, and run history in one web UI. AGPL-3.0, self-hostable with Docker Compose or Helm.
+* [Datanika](https://github.com/datanika-io/datanika-core) ⭐ 0 | 🐛 14 | 🌐 Python | 📅 2027-01-01 - Open-source platform that runs dbt-core transformations alongside dlt-powered extract and load, with 36 connectors, cron scheduling, and run history in one web UI. AGPL-3.0, self-hostable with Docker Compose or Helm.
 * [ModelDock](https://modeldock.run) - Hosted dbt-core scheduler. Connect your repo, pick dbt-core and adapter version, set a cron, run dbt-core in isolated Docker containers. No Airflow to manage.
 * [dlt (data load tool)](https://dlthub.com/) - Open source Python library for loading data into your warehouse, ready for dbt.
 * [Orchestrate dbt Core jobs with Airflow and Cosmos](https://www.astronomer.io/docs/airflow/airflow-dbt) - Run your dbt Core projects as Apache Airflow DAGs and Task Groups.
@@ -289,9 +289,9 @@ Schedule and run dbt, and load the data it transforms.
 
 Modeling patterns: Kimball, Data Vault and slowly changing dimensions.
 
-* [datavault4dbt](https://github.com/ScalefreeCOM/datavault4dbt) ⭐ 227 | 🐛 22 | 🌐 PLSQL | 📅 2026-12-02 - Macros for staging and creation of all DataVault-Entities you need, to build your own DataVault2.0 solution.
-* [TurboVault Engine](https://github.com/ScalefreeCOM/turbovault-engine) ⭐ 34 | 🐛 32 | 🌐 Python | 📅 2026-12-01 - Generates a complete dbt project of Data Vault models for the datavault4dbt package from source metadata (successor of turbovault4dbt).
-* [dbtvault-generator](https://github.com/Oracen/dbtvault-generator) ⭐ 21 | 🐛 2 | 🌐 Python | 📅 2023-07-27 - Generate AutomateDV (formerly dbtvault) files from YAML metadata.
+* [datavault4dbt](https://github.com/ScalefreeCOM/datavault4dbt) ⭐ 243 | 🐛 28 | 🌐 PLSQL | 📅 2026-12-23 - Macros for staging and creation of all DataVault-Entities you need, to build your own DataVault2.0 solution.
+* [TurboVault Engine](https://github.com/ScalefreeCOM/turbovault-engine) ⭐ 45 | 🐛 36 | 🌐 Python | 📅 2026-12-22 - Generates a complete dbt project of Data Vault models for the datavault4dbt package from source metadata (successor of turbovault4dbt).
+* [dbtvault-generator](https://github.com/Oracen/dbtvault-generator) ⭐ 20 | 🐛 1 | 🌐 Python | 📅 2023-07-27 - Generate AutomateDV (formerly dbtvault) files from YAML metadata.
 * [dbt-scd2-utils](https://github.com/henryupton/dbt-scd2-utils) ⭐ 10 | 🐛 3 | 🌐 Shell | 📅 2026-11-26 - Materializations for SCD Type 0, 1 and 2 tables on Snowflake with shared audit columns, soft-delete handling, a metadata-preserving full refresh and an `scd2_join` macro for temporal joins.
 * [metadv](https://github.com/data-diving/metadv) ⭐ 6 | 🐛 2 | 🌐 Python | 📅 2026-01-24 - Python library for generating models from a declarative YAML configuration. It supports multiple data modeling approaches including Data Vault 2.0, Anchor Modeling, and Dimensional Modeling, with template packages for popular dbt libraries.
 * [dq-vault](https://github.com/infinitelambda/dq-vault) ⭐ 5 | 🐛 0 | 🌐 Shell | 📅 2023-02-17 - Data Quality Observation of Data Vault layer.
@@ -307,23 +307,23 @@ Know what you have and where it comes from.
 
 Column-level lineage and impact analysis.
 
-* [dbt-colibri](https://github.com/b-ned/dbt-colibri) ⭐ 310 | 🐛 18 | 🌐 HTML | 📅 2026-10-05 - Self hostable column-level lineage for dbt core projects.
-* [dbt-column-lineage-extractor](https://github.com/canva-public/dbt-column-lineage-extractor) ⭐ 212 | 🐛 5 | 🌐 Python | 📅 2026-11-18 - Extract column-level lineage from dbt projects.
+* [dbt-colibri](https://github.com/b-ned/dbt-colibri) ⭐ 314 | 🐛 18 | 🌐 HTML | 📅 2026-10-05 - Self hostable column-level lineage for dbt core projects.
+* [dbt-column-lineage-extractor](https://github.com/canva-public/dbt-column-lineage-extractor) ⭐ 212 | 🐛 5 | 🌐 Python | 📅 2026-12-03 - Extract column-level lineage from dbt projects.
 * [dbt-lineagex](https://github.com/sfu-db/dbt-lineagex) ⭐ 40 | 🐛 2 | 🌐 Python | 📅 2024-04-25 - A Column Level Lineage Graph for dbt.
-* [sqllens](https://github.com/NiclasOlofsson/sqllens) ⭐ 4 | 🐛 16 | 🌐 TypeScript | 📅 2026-09-14 - TypeScript SQL parser and static analyzer: type inference, schema diagnostics, and column-level lineage. Reads Jinja-templated SQL (dbt models) natively, without rendering.
-* [dbt-column-lineage](https://github.com/Oisix/dbt-column-lineage) ⭐ 1 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-25 - Visualize the column-level lineage of dbt models.
+* [sqllens](https://github.com/NiclasOlofsson/sqllens) ⭐ 5 | 🐛 16 | 🌐 TypeScript | 📅 2026-09-14 - TypeScript SQL parser and static analyzer: type inference, schema diagnostics, and column-level lineage. Reads Jinja-templated SQL (dbt models) natively, without rendering.
+* [dbt-column-lineage](https://github.com/Oisix/dbt-column-lineage) ⭐ 1 | 🐛 4 | 🌐 TypeScript | 📅 2026-12-30 - Visualize the column-level lineage of dbt models.
 
 ### Docs, Diagrams & Catalogs
 
 Documentation sites, ERDs and data catalogs built from dbt metadata.
 
-* [dbterd](https://github.com/datnguye/dbterd) ⭐ 345 | 🐛 0 | 🌐 Python | 📅 2026-11-25 - CLI to generate DBML file from dbt manifest.json.
-* [Automatically generate ERD](https://github.com/dbt-labs/docs.getdbt.com/discussions/1541) ⭐ 224 | 🐛 192 | 🌐 JavaScript | 📅 2026-12-02 - Automatically generate ERDs and display in your docs site.
-* [ERD Studio](https://github.com/liam-machine/erd-studio) ⭐ 177 | 🐛 5 | 🌐 TypeScript | 📅 2026-12-02 - VS Code extension that puts a visual ERD designer inside your dbt repo. Two-stage (logical/physical) canvas, drift detection against `manifest.json`, auto-generated `selectors.yml`, and AI-readable semantic models (YAML/JSON) with a built-in harness for Claude, Copilot, Gemini, and Codex.
-* [dbt-exposures-crawler](https://github.com/voi-oss/dbt-exposures-crawler) ⭐ 64 | 🐛 3 | 🌐 Python | 📅 2024-01-25 - Automate the creation of dbt exposures from different sources.
-* [dbt-erdiagram-generator](https://github.com/intellishore/dbt-erdiagram-generator) ⭐ 51 | 🐛 3 | 🌐 Python | 📅 2023-02-07 - Generates ERDs from a dbt project.
+* [dbterd](https://github.com/datnguye/dbterd) ⭐ 348 | 🐛 0 | 🌐 Python | 📅 2027-01-02 - CLI to generate DBML file from dbt manifest.json.
+* [Automatically generate ERD](https://github.com/dbt-labs/docs.getdbt.com/discussions/1541) ⭐ 227 | 🐛 165 | 🌐 JavaScript | 📅 2026-12-24 - Automatically generate ERDs and display in your docs site.
+* [ERD Studio](https://github.com/liam-machine/erd-studio) ⭐ 182 | 🐛 4 | 🌐 TypeScript | 📅 2026-12-28 - VS Code extension that puts a visual ERD designer inside your dbt repo. Two-stage (logical/physical) canvas, drift detection against `manifest.json`, auto-generated `selectors.yml`, and AI-readable semantic models (YAML/JSON) with a built-in harness for Claude, Copilot, Gemini, and Codex.
+* [dbt-exposures-crawler](https://github.com/voi-oss/dbt-exposures-crawler) ⭐ 63 | 🐛 3 | 🌐 Python | 📅 2024-01-25 - Automate the creation of dbt exposures from different sources.
+* [dbt-erdiagram-generator](https://github.com/intellishore/dbt-erdiagram-generator) ⭐ 50 | 🐛 3 | 🌐 Python | 📅 2023-02-07 - Generates ERDs from a dbt project.
 * [metaplane cli](https://github.com/metaplane/cli) ⭐ 27 | 🐛 1 | 🌐 TypeScript | 📅 2025-02-14 - CLI that builds a browsable UI of your latest dbt run from the target folder.
-* [quickdbd-cli](https://github.com/MarkPhamm/quickdbd-cli) ⭐ 13 | 🐛 27 | 🌐 JavaScript | 📅 2026-12-02 - Interactive ER diagrams from a dbt `manifest.json` (keys and relationships inferred from tests) or QuickDBD/DBML text, readable at 200+ tables, with schema diffs as PR comments and a VS Code extension.
+* [quickdbd-cli](https://github.com/MarkPhamm/quickdbd-cli) ⭐ 15 | 🐛 23 | 🌐 JavaScript | 📅 2026-12-30 - Interactive ER diagrams from a dbt `manifest.json` (keys and relationships inferred from tests) or QuickDBD/DBML text, readable at 200+ tables, with schema diffs as PR comments and a VS Code extension.
 * [docbt](https://github.com/aleenprd/docbt) ⭐ 4 | 🐛 6 | 🌐 Python | 📅 2025-12-13 - Documentation Build Tool - Generate YAML documentation for dbt models with optional AI assistance. Built with Streamlit for an intuitive and familiar web interface.
 * [dbt Docs on Databricks Apps](https://apps-cookbook.dev/gallery/dbt-docs-on-databricks-apps) - Serve the site from `dbt docs generate` as a Databricks App, with a small Python server that handles the docs' client-side routing.
 * [dbt\_to\_dbdiagram](https://gist.github.com/pcreux/b2e4a288b272fb17a36d319734fbb8ee) - Generate an ERD via dbdiagram.io from a dbt project.
@@ -337,17 +337,17 @@ Documentation sites, ERDs and data catalogs built from dbt metadata.
 Masking, tagging and anonymizing sensitive data.
 
 * [dbt-snow-mask](https://github.com/entechlog/dbt-snow-mask) ⭐ 72 | 🐛 31 | 📅 2026-03-15 - A dbt package for Snowflake Dynamic Data Masking.
-* [dbt-privacy](https://github.com/pvcy/dbt-privacy) ⭐ 52 | 🐛 3 | 🌐 Makefile | 📅 2023-02-13 - Macros to make it easier to protect your customers' data.
+* [dbt-privacy](https://github.com/pvcy/dbt-privacy) ⭐ 53 | 🐛 3 | 🌐 Makefile | 📅 2023-02-13 - Macros to make it easier to protect your customers' data.
 * [dbt-tags](https://github.com/infinitelambda/dbt-tags) ⭐ 28 | 🐛 0 | 📅 2026-11-12 - Tag-based masking policies management in Snowflake.
 
 ## BI & Semantic Layer
 
 Metrics, semantic layers and BI tools that build on dbt models.
 
-* [Lightdash](https://github.com/lightdash/lightdash) ⭐ 6,270 | 🐛 1,167 | 🌐 TypeScript | 📅 2026-12-02 - Open source Looker alternative with deep dbt integration.
-* [MetricFlow](https://github.com/dbt-labs/metricflow) ⭐ 1,908 | 🐛 165 | 🌐 Python | 📅 2026-11-30 - Define metrics in code and generate the SQL to compute them. Powers the dbt Semantic Layer and replaces the deprecated dbt\_metrics package.
-* [dbt-metabase](https://github.com/gouline/dbt-metabase) ⭐ 627 | 🐛 0 | 🌐 Python | 📅 2026-12-02 - Model synchronization from dbt to Metabase.
-* [dbt2looker](https://github.com/lightdash/dbt2looker) ⭐ 194 | 🐛 33 | 🌐 Python | 📅 2024-08-20 - Generate Looker views for dbt models.
+* [Lightdash](https://github.com/lightdash/lightdash) ⭐ 6,311 | 🐛 1,073 | 🌐 TypeScript | 📅 2027-01-01 - Open source Looker alternative with deep dbt integration.
+* [MetricFlow](https://github.com/dbt-labs/metricflow) ⭐ 1,973 | 🐛 168 | 🌐 Python | 📅 2026-12-29 - Define metrics in code and generate the SQL to compute them. Powers the dbt Semantic Layer and replaces the deprecated dbt\_metrics package.
+* [dbt-metabase](https://github.com/gouline/dbt-metabase) ⭐ 627 | 🐛 0 | 🌐 Python | 📅 2026-12-31 - Model synchronization from dbt to Metabase.
+* [dbt2looker](https://github.com/lightdash/dbt2looker) ⭐ 193 | 🐛 33 | 🌐 Python | 📅 2024-08-20 - Generate Looker views for dbt models.
 * [Business Intelligence Standards](https://github.com/flexanalytics/dbt-business-intelligence) ⭐ 158 | 🐛 5 | 🌐 Python | 📅 2026-04-30 - Best practices in Business Intelligence standards for integrating with dbt.
 * [dbt-superset-lineage](https://github.com/slidoapp/dbt-superset-lineage) ⚠️ Archived - Push and pull metadata between dbt and Superset.
 * [dal](https://github.com/coterahq/dal) ⭐ 27 | 🐛 0 | 🌐 Go | 📅 2022-04-11 - Build a GraphQL API on top of your dbt project.
@@ -364,7 +364,7 @@ Metrics, semantic layers and BI tools that build on dbt models.
 
 Feature engineering, in-warehouse models and ML workflows around dbt.
 
-* [dbt-ml-preprocessing](https://github.com/omnata-labs/dbt-ml-preprocessing) ⭐ 185 | 🐛 7 | 🌐 Python | 📅 2023-07-03 - A SQL port of scikit-learn's preprocessing module, provided as cross-database dbt macros.
+* [dbt-ml-preprocessing](https://github.com/omnata-labs/dbt-ml-preprocessing) ⭐ 184 | 🐛 7 | 🌐 Python | 📅 2023-07-03 - A SQL port of scikit-learn's preprocessing module, provided as cross-database dbt macros.
 * [dbt\_linreg](https://github.com/dwreeves/dbt_linreg) ⭐ 79 | 🐛 4 | 🌐 Python | 📅 2026-09-04 - Linear regression in SQL using dbt.
 * [dbt\_ml](https://github.com/kristeligt-dagblad/dbt_ml) ⭐ 77 | 🐛 13 | 🌐 Makefile | 📅 2026-02-07 - Package for dbt that allows users to train, audit and use BigQuery ML models.
 * [dbt-feature-store](https://github.com/fal-ai/dbt_feature_store) ⭐ 38 | 🐛 1 | 🌐 Python | 📅 2022-12-16 - Macros to build a feature store right within your dbt project.
@@ -379,7 +379,7 @@ Keep large projects fast, cheap and manageable.
 
 Repository layout, multi-project setups and dbt Mesh.
 
-* [dbt-loom](https://github.com/adrienneyager/dbt-loom) ⭐ 231 | 🐛 23 | 🌐 Python | 📅 2026-09-23 - A dbt-core plugin to weave together multi-project dbt-core deployments.
+* [dbt-loom](https://github.com/adrienneyager/dbt-loom) ⭐ 231 | 🐛 24 | 🌐 Python | 📅 2026-09-23 - A dbt-core plugin to weave together multi-project dbt-core deployments.
 * [Accelerating and Scaling dbt for the Enterprise](https://www.phdata.io/blog/accelerating-and-scaling-dbt-for-the-enterprise/) - Guide for large scale dbt projects.
 * [dbt Monorepo Workflow](https://www.loom.com/share/3b4f2d1d209444f1bff75bf4aac2fe1c) - How to get started with a team dbt workflow in a monorepo.
 * [How to configure your dbt repository](https://discourse.getdbt.com/t/how-to-configure-your-dbt-repository-one-or-many/2121) - Mono-repo or not mono-repo?
@@ -388,11 +388,11 @@ Repository layout, multi-project setups and dbt Mesh.
 
 Run metadata, warehouse cost and query performance.
 
-* [dbt\_artifacts](https://github.com/brooklyn-data/dbt_artifacts) ⭐ 409 | 🐛 84 | 🌐 Shell | 📅 2026-11-06 - Builds a mart of tables from dbt artifacts in your warehouse, to monitor runs, models and tests over time.
-* [dbt-snowflake-monitoring](https://github.com/get-select/dbt-snowflake-monitoring) ⭐ 264 | 🐛 33 | 📅 2026-03-18 - A dbt package to help you monitor Snowflake performance and costs.
-* [dbt-cost-optimization](https://github.com/dbt-labs/dbt-cost-optimization) ⭐ 35 | 🐛 3 | 📅 2026-11-02 - Package by dbt Labs that analyzes warehouse compute, storage and query patterns and recommends clustering, materialization and warehouse sizing changes. GA on Snowflake, beta on Databricks, BigQuery and Redshift.
+* [dbt\_artifacts](https://github.com/brooklyn-data/dbt_artifacts) ⭐ 409 | 🐛 86 | 🌐 Shell | 📅 2026-11-06 - Builds a mart of tables from dbt artifacts in your warehouse, to monitor runs, models and tests over time.
+* [dbt-snowflake-monitoring](https://github.com/get-select/dbt-snowflake-monitoring) ⭐ 263 | 🐛 34 | 📅 2026-03-18 - A dbt package to help you monitor Snowflake performance and costs.
+* [dbt-cost-optimization](https://github.com/dbt-labs/dbt-cost-optimization) ⭐ 36 | 🐛 3 | 📅 2026-11-02 - Package by dbt Labs that analyzes warehouse compute, storage and query patterns and recommends clustering, materialization and warehouse sizing changes. GA on Snowflake, beta on Databricks, BigQuery and Redshift.
 * [dbt-dag-monitoring](https://github.com/techindicium/dbt-dag-monitoring) ⭐ 30 | 🐛 12 | 🌐 Shell | 📅 2025-02-14 - A dbt package for monitoring Airflow DAGs and tasks.
-* [dbt-hodor](https://github.com/alaturqua/dbt-hodor) ⭐ 13 | 🐛 2 | 🌐 Python | 📅 2026-12-01 - Reuses unchanged models and rebuilds only when their code or upstream data changed, cutting run time and warehouse cost. A free, self-hosted alternative to dbt State.
+* [dbt-hodor](https://github.com/alaturqua/dbt-hodor) ⭐ 16 | 🐛 0 | 🌐 Python | 📅 2026-12-23 - Reuses unchanged models and rebuilds only when their code or upstream data changed, cutting run time and warehouse cost. A free, self-hosted alternative to dbt State.
 * [dbt\_otel\_export](https://github.com/irvingpop/dbt_otel_export) ⭐ 11 | 🐛 0 | 🌐 PLpgSQL | 📅 2025-06-20 - Takes dbt runs and turns them into OpenTelemetry traces.
 * [snowflake-resource-monitoring](https://github.com/dbt-labs/snowflake-resource-monitoring) ⭐ 8 | 🐛 1 | 📅 2025-02-03 - Package by dbt Labs to monitor Snowflake usage.
 * [usagedata](https://github.com/anjane-tech/usagedata) ⭐ 6 | 🐛 2 | 📅 2025-03-07 - Database- and table-level usage insights from Snowflake.
@@ -404,13 +404,13 @@ Run metadata, warehouse cost and query performance.
 
 API clients, integrations and automation for dbt Cloud.
 
-* [Terraform provider for dbt Cloud](https://github.com/dbt-labs/terraform-provider-dbtcloud) ⭐ 117 | 🐛 10 | 🌐 Go | 📅 2026-12-02 - Manage dbt Cloud as infrastructure as code, now maintained by dbt Labs.
+* [Terraform provider for dbt Cloud](https://github.com/dbt-labs/terraform-provider-dbtcloud) ⭐ 116 | 🐛 10 | 🌐 Go | 📅 2026-12-23 - Manage dbt Cloud as infrastructure as code, now maintained by dbt Labs.
 * [dbtc](https://github.com/dpguthrie/dbtc) ⭐ 41 | 🐛 4 | 🌐 Python | 📅 2025-05-08 - Unofficial Python client for the dbt Cloud APIs.
 * [GitHub Action: Cancel Running CI Job](https://github.com/Stevedow99/dbt-cloud-cancel-running-ci-job-action) ⭐ 15 | 🐛 1 | 🌐 Python | 📅 2024-09-23 - Cancels stale dbt Cloud CI runs when new commits arrive, so CI always tests the newest code.
 * [dbt-streamdeck](https://github.com/adrienneyager/dbt-streamdeck) ⭐ 6 | 🐛 1 | 🌐 JavaScript | 📅 2024-02-09 - Stream Deck plugin that shows the status of dbt Cloud models and jobs.
 * [dbt\_cloud\_run\_cost](https://github.com/danthelion/dbt_cloud_run_cost) ⭐ 5 | 🐛 0 | 📅 2023-08-13 - Package to calculate dbt Cloud usage-based cost.
 * [Raycast dbt Metadata](https://github.com/b-per/raycast-dbt-cloud-metadata) ⭐ 3 | 🐛 2 | 🌐 TypeScript | 📅 2022-10-26 - Queries the dbt Cloud API to return some useful information about your models (number of tests, time they took to run etc…).
-* [dbt-cloud-download-artifacts-action](https://github.com/pgoslatara/dbt-cloud-download-artifacts-action) ⭐ 2 | 🐛 2 | 🌐 Python | 📅 2026-11-28 - A GitHub action for downloading dbt artifacts from dbt Cloud CI jobs.
+* [dbt-cloud-download-artifacts-action](https://github.com/pgoslatara/dbt-cloud-download-artifacts-action) ⭐ 2 | 🐛 3 | 🌐 Python | 📅 2026-12-26 - A GitHub action for downloading dbt artifacts from dbt Cloud CI jobs.
 * [Discovery API use-cases](https://docs.getdbt.com/docs/dbt-apis/discovery-use-cases-and-examples) - Use-cases and examples for the dbt Cloud Discovery API.
 * [Raycast dbt Jobs](https://www.raycast.com/zsombor-flds/dbtcloud) - Raycast integration to monitor dbt Cloud Jobs.
 
@@ -418,19 +418,19 @@ API clients, integrations and automation for dbt Cloud.
 
 General-purpose dbt packages. Packages for a specific topic are listed in that topic's section.
 
-* [dbt\_audit\_helper](https://github.com/dbt-labs/dbt-audit-helper/) ⭐ 426 | 🐛 11 | 📅 2026-05-19 - Macros for data audits that compare columns values and schemas between tables.
-* [dbt-external-tables](https://github.com/dbt-labs/dbt-external-tables) ⭐ 389 | 🐛 70 | 🌐 Jupyter Notebook | 📅 2026-11-25 - Macros to stage your external sources.
-* [dbt\_constraints](https://github.com/Snowflake-Labs/dbt_constraints) ⭐ 181 | 🐛 1 | 🌐 SQL | 📅 2026-10-21 - Generate database constraints based on the tests in a dbt project.
+* [dbt\_audit\_helper](https://github.com/dbt-labs/dbt-audit-helper/) ⭐ 424 | 🐛 11 | 📅 2026-05-19 - Macros for data audits that compare columns values and schemas between tables.
+* [dbt-external-tables](https://github.com/dbt-labs/dbt-external-tables) ⭐ 389 | 🐛 72 | 🌐 Jupyter Notebook | 📅 2026-11-25 - Macros to stage your external sources.
+* [dbt\_constraints](https://github.com/Snowflake-Labs/dbt_constraints) ⭐ 181 | 🐛 2 | 🌐 SQL | 📅 2026-10-21 - Generate database constraints based on the tests in a dbt project.
 * [dbt-incremental-stream](https://github.com/arnoN7/dbt-incremental-stream) ⭐ 39 | 🐛 3 | 🌐 Python | 📅 2026-02-05 - A dbt package for Snowflake Streams.
-* [dbt-fivetran-utils](https://github.com/fivetran/dbt_fivetran_utils) ⭐ 34 | 🐛 23 | 🌐 Shell | 📅 2026-11-20 - General macros and helpers.
-* [dbt-date](https://github.com/godatadriven/dbt-date) ⭐ 31 | 🐛 3 | 🌐 Python | 📅 2026-11-09 - Date logic and calendar functionality.
+* [dbt-fivetran-utils](https://github.com/fivetran/dbt_fivetran_utils) ⭐ 33 | 🐛 23 | 🌐 Shell | 📅 2026-12-22 - General macros and helpers.
+* [dbt-date](https://github.com/godatadriven/dbt-date) ⭐ 32 | 🐛 6 | 🌐 Python | 📅 2026-12-30 - Date logic and calendar functionality.
 * [dbt-translate](https://github.com/datnguye/dbt-translate) ⭐ 10 | 🐛 0 | 🌐 TSQL | 📅 2023-10-21 - Translate numbers into words.
 * [dbt\_diving](https://github.com/data-diving/dbt_diving) ⭐ 6 | 🐛 3 | 🌐 Shell | 📅 2026-01-15 - A free to use dbt package with helper macros.
 * [dbt-reconfigured](https://github.com/Nipsuli/dbt-reconfigured) ⭐ 3 | 🐛 0 | 🌐 Shell | 📅 2024-03-07 - A dbt package containing reconfigured macros.
 * [dbt\_tld](https://github.com/GJMcClintock/dbt_tld) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2026-02-15 - A self-updating dbt library that will maintain a list of current IANA/ICANN recognized top level domains.
-* [dbt\_llm\_prices](https://github.com/Mattbusel/dbt_llm_prices) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-11-16 - A dated price table of 146 LLM models and a `cost()` macro that turns token counts in your usage tables into dollars, including cache and batch pricing, tested on DuckDB and Postgres.
 * [dbt-unirate](https://github.com/UniRate-API/dbt-unirate) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-07-08 - Currency exchange rate macros and models for dbt, powered by the UniRate API.
 * [dbt-census-utils](https://github.com/sutrolabs/dbt_census_utils) ⭐ 0 | 🐛 3 | 📅 2026-03-30 - A collection of dbt macros for working with Census data.
+* [dbt\_llm\_prices](https://github.com/Mattbusel/dbt_llm_prices) - A dated price table of 146 LLM models and a `cost()` macro that turns token counts in your usage tables into dollars, including cache and batch pricing, tested on DuckDB and Postgres.
 * [dbt-profiler](https://hub.getdbt.com/data-mie/dbt_profiler/latest) - Data profiling and doc block generator.
 * [dbt\_utils](https://hub.getdbt.com/dbt-labs/dbt_utils/latest) - General macros library. A must have.
 
@@ -438,9 +438,9 @@ General-purpose dbt packages. Packages for a specific topic are listed in that t
 
 Connect dbt to more platforms.
 
-* [dbt-fabric](https://github.com/microsoft/dbt-fabric) ⭐ 155 | 🐛 35 | 🌐 Python | 📅 2026-11-14 - A dbt adapter for working with Microsoft Fabric Data Warehouses.
+* [dbt-fabric](https://github.com/microsoft/dbt-fabric) ⭐ 158 | 🐛 38 | 🌐 Python | 📅 2026-12-28 - A dbt adapter for working with Microsoft Fabric Data Warehouses.
 * [dbt-excel](https://github.com/godatadriven/dbt-excel) ⭐ 96 | 🐛 10 | 🌐 Python | 📅 2026-03-12 - A dbt adapter for working with Excel.
-* [dbt-fabricspark](https://github.com/microsoft/dbt-fabricspark) ⭐ 72 | 🐛 1 | 🌐 Python | 📅 2026-12-02 - A code package from Microsoft for enabling dbt to work with Synapse Spark in Microsoft Fabric.
+* [dbt-fabricspark](https://github.com/microsoft/dbt-fabricspark) ⭐ 73 | 🐛 1 | 🌐 Python | 📅 2027-01-01 - A code package from Microsoft for enabling dbt to work with Synapse Spark in Microsoft Fabric.
 * [dbt-timescaledb](https://github.com/sdebruyn/dbt-timescaledb) ⭐ 45 | 🐛 6 | 🌐 Python | 📅 2026-11-17 - The TimescaleDB adapter plugin for dbt.
 * [dbt-fabricsparknb](https://insight-services-apac.github.io/APAC-Capability-DAI-DbtFabricSparkNb/) - Generates Fabric Spark notebooks from dbt, by Insight; a fork of Microsoft's dbt-fabricspark.
 * [Supported Adapters](https://docs.getdbt.com/docs/supported-data-platforms) - Trusted and community adapters listed by dbt Labs.
@@ -449,9 +449,9 @@ Connect dbt to more platforms.
 
 Complete projects to learn from, most of them runnable out of the box.
 
-* [transfermarkt-datasets](https://github.com/dcaribou/transfermarkt-datasets) ⭐ 532 | 🐛 51 | 🌐 Python | 📅 2026-09-05 - E2E dbt project for scraping and transforming football data from Transfermarkt.
-* [Jaffle Shop](https://github.com/dbt-labs/jaffle-shop) ⭐ 406 | 🐛 21 | 📅 2026-11-24 - Sandbox project from dbt Labs, built around a fictional sandwich shop, for learning and testing.
-* [awesome-public-dbt-projects](https://github.com/InfuseAI/awesome-public-dbt-projects) ⭐ 225 | 🐛 2 | 📅 2023-12-28 - A curated list of awesome public dbt projects.
+* [transfermarkt-datasets](https://github.com/dcaribou/transfermarkt-datasets) ⭐ 543 | 🐛 51 | 🌐 Python | 📅 2026-09-05 - E2E dbt project for scraping and transforming football data from Transfermarkt.
+* [Jaffle Shop](https://github.com/dbt-labs/jaffle-shop) ⭐ 418 | 🐛 21 | 📅 2026-12-16 - Sandbox project from dbt Labs, built around a fictional sandwich shop, for learning and testing.
+* [awesome-public-dbt-projects](https://github.com/InfuseAI/awesome-public-dbt-projects) ⭐ 228 | 🐛 2 | 📅 2023-12-28 - A curated list of awesome public dbt projects.
 * [airflow-dbt-demo](https://github.com/astronomer/airflow-dbt-demo) ⭐ 187 | 🐛 7 | 🌐 Python | 📅 2023-08-23 - Demonstration of Airflow integration.
 * [mdsfest-opensource-mds](https://github.com/dagster-io/mdsfest-opensource-mds) ⭐ 171 | 🐛 2 | 🌐 Python | 📅 2025-08-27 - Demo project for open source MDS.
 * [dag-stack](https://github.com/spbail/dag-stack) ⭐ 167 | 🐛 2 | 🌐 HTML | 📅 2021-07-14 - Demo stack combining dbt, Airflow and Great Expectations.
@@ -461,8 +461,8 @@ Complete projects to learn from, most of them runnable out of the box.
 * [dbt\_workspace](https://github.com/randypitcherii/dbt_workspace) ⭐ 62 | 🐛 1 | 🌐 PLpgSQL | 📅 2023-05-17 - A workspace template for dbt demos.
 * [Use dbt inside Visual Studio Code development containers](https://github.com/davidgasquez/dbt-devcontainer) ⭐ 44 | 🐛 1 | 🌐 Dockerfile | 📅 2026-05-19 - Set up your dbt environment with pre-installed extensions.
 * [Cloud Cost Monitoring](https://github.com/randypitcherii/cloud_cost_monitoring) ⭐ 38 | 🐛 1 | 🌐 PLSQL | 📅 2020-03-01 - A dbt project to monitor cloud costs.
+* [dbt-fake](https://github.com/leogodin217/dbt-fake) ⭐ 36 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2024-01-07 - Daily updated fake data for dbt learning and projects.
 * [attribution-playbook](https://github.com/dbt-labs/attribution-playbook) ⚠️ Archived - A worked example to demonstrate how to model customer attribution.
-* [dbt-fake](https://github.com/leogodin217/dbt-fake) ⭐ 35 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2024-01-07 - Daily updated fake data for dbt learning and projects.
 * [Data-aware orchestration](https://github.com/jonathanneo/data-aware-orchestration) ⭐ 31 | 🐛 0 | 🌐 Python | 📅 2023-01-20 - Dagster's ability to create a global dependency graph between different dbt projects.
 * [mdsinabox](https://github.com/matsonj/mdsinabox) ⭐ 19 | 🐛 4 | 🌐 JavaScript | 📅 2023-06-28 - MDS in a box deployed anywhere.
 * [dbt-github-workflow](https://github.com/slve/dbt-github-workflow) ⭐ 17 | 🐛 0 | 🌐 Makefile | 📅 2022-03-27 - Deploy BigQuery + Airflow.
@@ -531,7 +531,7 @@ Places to ask questions and follow along.
 * [dbt Labs TikTok](https://www.tiktok.com/@dbtlabs) - Official TikTok channel of dbt Labs.
 * [Locally Optimistic](https://locallyoptimistic.com/about/) - A Slack community of aspiring analytics leaders discussing and sharing lessons learned and challenges from their experiences in using data.
 * [DataTalks.Club](https://datatalks.club/) - Global online community of data enthusiasts. Podcasts and blogs, etc. are distributed with high frequency.
-* [dbt Community Discussions](https://github.com/dbt-labs/docs.getdbt.com/discussions) ⭐ 224 | 🐛 192 | 🌐 JavaScript | 📅 2026-12-02 - GitHub Discussions on the dbt docs repo, the successor of the dbt Discourse forum.
+* [dbt Community Discussions](https://github.com/dbt-labs/docs.getdbt.com/discussions) ⭐ 227 | 🐛 165 | 🌐 JavaScript | 📅 2026-12-24 - GitHub Discussions on the dbt docs repo, the successor of the dbt Discourse forum.
 * [dbt Slack](https://www.getdbt.com/community) - Energy-filled hub of analytics engineers (Highly recommended).
 * [r/dataengineering](https://www.reddit.com/r/dataengineering/) - Subreddit of data engineering topics.
 
@@ -545,4 +545,4 @@ Thanks for all the great resources! Can't see your avatar? Check the contributio
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-02._
